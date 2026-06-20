@@ -1,0 +1,53 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Python packaging and PyInstaller output
+build/
+dist/
+*.egg-info/
+*.spec.bak
+
+# Node / Vite
+node_modules/
+*.tsbuildinfo
+.vite/
+
+# Local application data
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-shm
+*.sqlite3-wal
+
+# Local reference documents
+Universal_AI_Memory_Layer_Build_Guide.pdf
+
+# Logs
+*.log
+*.log.*
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
